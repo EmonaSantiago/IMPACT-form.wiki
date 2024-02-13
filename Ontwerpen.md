@@ -24,6 +24,8 @@
 # Versie 01
 ## Eind ontwerp
 ### Responsive Design
+<img width="947" alt="Schermafbeelding 2024-02-13 om 15 28 10" src="https://github.com/EmonaSantiago/IMPACT-form/assets/90447045/ee95dab7-a4f5-49bd-b0fa-bdbe7eef94d1">
+
 ## Atomic Design
 ## Activity diagram
 ### Components
