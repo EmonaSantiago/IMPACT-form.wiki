@@ -1,9 +1,18 @@
 # ⚠️ Ontwerp fase
 ### Navigeer door het Ontwerp fase heen
-* []()
-* []()
-* []()
-* []()
+* [💭Divergeren]()
+  - ✍️Lo-fi & Hi-fi
+* [🔍Convergeren]()
+* [🎨Huisstijl]()
+  - Mood boards aanmeldformulier
+  - Impact Figma bestand 
+* [Versie 01]()
+  - Eind ontwerp
+  - Responsive Design
+* [Atomic Design]()
+* [Activity diagram]()
+* [Components]()
+
 
 ## 💭Divergeren 
 ### ✍️Lo-fi & Hi-fi
