@@ -7,3 +7,14 @@
 ## 🔍Convergeren
 
 ## 🎨Huisstijl
+
+***
+
+# Versie 01
+## Eind ontwerp
+### Responsive Design
+## Atomic Design
+## Activity diagram
+### Components
+
+
