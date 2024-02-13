@@ -1,4 +1,7 @@
 # ⚠️ Ontwerp fase
+### Navigeer door het Ontwerp fase heen
+* []()
+* []()
 
 ## 💭Divergeren 
 ### ✍️Lo-fi & Hi-fi
