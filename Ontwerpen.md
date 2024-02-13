@@ -27,7 +27,11 @@
 <img width="947" alt="Schermafbeelding 2024-02-13 om 15 28 10" src="https://github.com/EmonaSantiago/IMPACT-form/assets/90447045/ee95dab7-a4f5-49bd-b0fa-bdbe7eef94d1">
 
 ## Atomic Design
+<img width="1334" alt="Schermafbeelding 2024-02-13 om 17 33 31" src="https://github.com/EmonaSantiago/IMPACT-form/assets/90447045/d84ec1a1-b543-4460-867e-f1a4603d48a0">
+
+
 ## Activity diagram
 ### Components
+
 
 
