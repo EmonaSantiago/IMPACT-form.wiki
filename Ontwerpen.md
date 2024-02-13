@@ -1,17 +1,17 @@
 # ⚠️ Ontwerp fase
 ### Navigeer door het Ontwerp fase heen
-* [💭Divergeren]()
+* [💭Divergeren](https://github.com/EmonaSantiago/IMPACT-form/wiki/Ontwerpen#divergeren)
   - ✍️Lo-fi & Hi-fi
-* [🔍Convergeren]()
-* [🎨Huisstijl]()
+* [🔍Convergeren](https://github.com/EmonaSantiago/IMPACT-form/wiki/Ontwerpen#convergeren)
+* [🎨Huisstijl](https://github.com/EmonaSantiago/IMPACT-form/wiki/Ontwerpen#huisstijl)
   - Mood boards aanmeldformulier
   - Impact Figma bestand 
-* [Versie 01]()
+* [Versie 01](https://github.com/EmonaSantiago/IMPACT-form/wiki/Ontwerpen#versie-01)
   - Eind ontwerp
   - Responsive Design
-* [Atomic Design]()
-* [Activity diagram]()
-* [Components]()
+* [Atomic Design](https://github.com/EmonaSantiago/IMPACT-form/wiki/Ontwerpen#atomic-design)
+* [Activity diagram](https://github.com/EmonaSantiago/IMPACT-form/wiki/Ontwerpen#activity-diagram)
+* [Components](https://github.com/EmonaSantiago/IMPACT-form/wiki/Ontwerpen#components)
 
 
 ## 💭Divergeren 
