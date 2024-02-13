@@ -2,11 +2,11 @@ Welcome to the IMPACT-form wiki!
 
 ### Navigeer door de Wiki heen! 
 
-⚠️ [Analyse]()
+⚠️ [Analyse](https://github.com/EmonaSantiago/IMPACT-form/wiki/Analyse)
 
-⚠️ [Ontwerpen]()
+⚠️ [Ontwerpen](https://github.com/EmonaSantiago/IMPACT-form/wiki/Ontwerpen)
 
-⚠️ [Bouwen]()
+⚠️ [Bouwen](https://github.com/EmonaSantiago/IMPACT-form/wiki/Bouwen)
 
-⚠️ [Testen]()
+⚠️ [Testen](https://github.com/EmonaSantiago/IMPACT-form/wiki/Testen)
 
