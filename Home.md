@@ -10,5 +10,3 @@ Welcome to the IMPACT-form wiki!
 
 ⚠️ [Testen]()
 
-⚠️ [Integreren]()
-
